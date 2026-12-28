@@ -194,7 +194,7 @@ def _format_excel_sheet(worksheet):
     for column_cells in worksheet.columns:
         letter = column_cells[0].column_letter
         header = str(column_cells[0].value or "")
-        max_length = max((len(str(cell.value)) if cell.value is not None else 0) for cell in column_cells[1:])
+        max_length = max((len(str(cell.value)) if cell.value is not None else 0 for cell in column_cells[1:]), default=0)
         preferred = max(len(header) + 2, min(max_length + 2, 38))
         worksheet.column_dimensions[letter].width = min(max(preferred, 13), 42)
         for cell in column_cells[1:]:
