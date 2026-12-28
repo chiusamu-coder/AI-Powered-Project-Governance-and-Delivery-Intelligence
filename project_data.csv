@@ -1,0 +1,9 @@
+Task,Owner,Priority,Progress,Days_Left,Risk_Override
+Requirement Gathering,Sneha,High,100,-2,Automatic
+Project Planning,Rahul,High,100,0,Automatic
+UI Design,Priya,Medium,90,2,Automatic
+Development,Amit,Medium,60,5,Automatic
+Testing,Neha,High,25,1,High
+Client Approval,Rahul,Medium,0,4,Automatic
+Deployment,Amit,High,0,8,Automatic
+Documentation,Priya,Low,10,10,Automatic
